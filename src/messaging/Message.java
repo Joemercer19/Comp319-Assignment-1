@@ -3,7 +3,7 @@ package messaging;
 public class Message {
     private String text;
     private Urgency urgency;
-    private User ecipient;
+    private User recipient;
 
     public Message(String text, Urgency urgency, User recipient) {
         if (text == null || text.isBlank()) {
@@ -25,7 +25,7 @@ public class Message {
     public Urgency getUrgency() {
         return this.urgency;
     }
-    public User recipient sampleMessage.getRecipient().getEmailAddress().getEmail(){
+    public User getRecipient() {
         return this.recipient;
     }   
 }
