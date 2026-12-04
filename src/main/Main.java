@@ -2,7 +2,9 @@ package main;
 import messaging.PhoneNumber;
 import messaging.EmailAddress;
 import messaging.PostalAddress;
+import messaging.ResponseCode;
 import messaging.User;
+import messaging.DeliveryResponse;
 
 public class Main {
     public static void main (String args[]) {
@@ -20,8 +22,10 @@ public class Main {
      User sampleUser = new User(samplePhone, sampleEmail, sampleAddress);
      System.out.println(sampleUser.getPhoneNumber().getNumber());
      System.out.println(sampleUser.getEmailAddress().getEmail());
-     System.out.println(sampleUser.getPostalAddress().getAddressLine());    }
+     System.out.println(sampleUser.getPostalAddress().getAddressLine());    
 
-    
-
+     DeliveryResponse sampleResponse = new DeliveryResponse(ResponseCode.FAILED, "All providers failed");
+     System.out.println(sampleResponse.getCode());
+     System.out.println(sampleResponse.getDescription());
+    }
 }

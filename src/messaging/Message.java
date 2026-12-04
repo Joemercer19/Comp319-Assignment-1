@@ -3,7 +3,7 @@ package messaging;
 public class Message {
     private String text;
     private Urgency urgency;
-    private User recipient;
+    private User ecipient;
 
     public Message(String text, Urgency urgency, User recipient) {
         if (text == null || text.isBlank()) {
