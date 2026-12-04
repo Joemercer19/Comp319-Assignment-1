@@ -28,10 +28,7 @@ public class PostalAddress {
             throw new IllegalArgumentException("Invalid postal code");
         }
         String start = postalCode.substring(0, postalCode.length() - 3).strip();
-        if (!start.matches("[A-Za-z0-9 ]+")) {
-            throw new IllegalArgumentException("Invalid postal code");
-        }
-        if (!start.matches("[A-Za-z]{1}[0-9]{2}")){
+        if (!start.matches("[A-Za-z]{1,2}[0-9][A-Za-z0-9]?")) {
             throw new IllegalArgumentException("Invalid postal code");
         }
             this.postalCode = postalCode;
